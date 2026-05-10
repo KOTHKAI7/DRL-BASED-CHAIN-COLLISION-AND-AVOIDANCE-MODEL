@@ -1,0 +1,21 @@
+{
+  "run_id": "pilot__bridge_mappo__realistic__seed_42",
+  "phase": "pilot",
+  "method": "bridge_mappo",
+  "category": "training",
+  "base_config": "configs/v2_mappo_experiment.yaml",
+  "regime": "realistic",
+  "seed": 42,
+  "command": "python train.py --config configs/v2_mappo_experiment.yaml --override seed=42 --override regime=realistic --override 'channel.latency_ms=[20,80]' --override 'channel.packet_loss_prob=[0.05,0.15]' --override training.log_dir=experiments/tmp_csv/pilot__bridge_mappo__realistic__seed_42 --override training.checkpoint_dir=experiments/tmp_ckpt/pilot__bridge_mappo__realistic__seed_42 --max-steps 1000 --override training.max_episodes=30 --override training.checkpoint_freq=999999",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:41:20+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T11:43:11+05:30",
+  "end_timestamp": "2026-04-05T11:43:30+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\pilot\\bridge_mappo\\realistic\\seed_42\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\pilot\\bridge_mappo\\realistic\\seed_42\\metrics.csv",
+  "artifact_size_bytes": 965,
+  "artifact_sha256": "12cce0143295649226acc9cae713e8e9885444836d06dcb4497023b6d875f163"
+}

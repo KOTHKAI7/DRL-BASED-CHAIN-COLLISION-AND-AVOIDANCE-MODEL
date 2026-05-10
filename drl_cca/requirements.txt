@@ -1,0 +1,29 @@
+# WSL2 Ubuntu runtime only.
+# Install from inside a Python 3.11 virtual environment located in the Linux filesystem
+# (for example /home/<user>/drl_cca/.venv), not from Windows and not from /mnt/c.
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+# Core RL
+torch==2.3.0+cu121
+torchvision==0.18.0+cu121
+stable-baselines3==2.3.2
+gymnasium==0.29.1
+
+# SUMO / TraCI
+traci==1.20.0
+sumolib==1.20.0
+
+# Channel modeling
+# Sionna RT 2.0.1 provides the PathSolver API required by envs/channel.py.
+# We do not depend on TensorFlow-backed Sionna PHY in the runtime training loop.
+sionna-rt==2.0.1
+
+# Data and config
+numpy==1.26.4
+pandas==2.2.2
+pyyaml==6.0.1
+matplotlib>=3.10,<3.11
+scipy>=1.14.1,<1.15
+
+# Utilities
+tqdm==4.66.4

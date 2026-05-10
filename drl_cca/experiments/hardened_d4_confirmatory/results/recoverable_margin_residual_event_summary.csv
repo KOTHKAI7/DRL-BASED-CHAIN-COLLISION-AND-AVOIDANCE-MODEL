@@ -1,0 +1,2 @@
+family,classification,safe_same_lane_available_count,safe_lateral_available_count,event_count,raw_action_worse_count,shield_projection_worse_count,unrecoverable_geometry_count,method_exposure_difference_count,insufficient_evidence_count,recommended_next_action,confidence,evidence_summary
+recoverable_margin,policy_recovery_failure,0,4,4,3,0,0,0,0,policy objective refinement,0.78,4 CHIRP primary-event rows scored with full current/target-lane geometry over 3 horizons; safe same-lane events=0; safe lateral events=4.

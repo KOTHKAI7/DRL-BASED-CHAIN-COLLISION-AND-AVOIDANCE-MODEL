@@ -1,0 +1,54 @@
+{
+  "phase": "phase_1_ranker_fix_freeze",
+  "gate_decision": "PASS_WITH_DIRTY_WORKTREE_CAVEAT",
+  "ranker_fix_scope": {
+    "agents/chirp_safegraph_agent.py": "recovery_ranker low_margin_ttc_trigger default is 1.8",
+    "configs/chirp_safegraph_full.yaml": "recovery_ranker.low_margin_ttc_trigger is 1.8",
+    "configs/chirp_safegraph_no_shield.yaml": "recovery_ranker.low_margin_ttc_trigger is 1.8",
+    "tests/test_recovery_aware_policy_objective.py": "regression coverage for no activation above emergency TTC trigger and preserved recoverable-margin emergency activation"
+  },
+  "forbidden_behavior_changes_in_phase_1": {
+    "benchmark_parameters": false,
+    "primary_metric_definitions": false,
+    "metric_thresholds": false,
+    "shield_behavior": false,
+    "legality_behavior": false,
+    "baseline_comparator_configs": false
+  },
+  "worktree_caveat": "The repository is dirty and many files are untracked; this review certifies the current accepted ranker fix scope and verification results, not a clean git baseline.",
+  "verification": [
+    {
+      "command": "python -m py_compile agents/chirp_safegraph_agent.py train.py envs/sumo_env.py scripts/run_recoverable_margin_recovery_refinement_trace.py",
+      "status": "PASS"
+    },
+    {
+      "command": "python verify_configs.py",
+      "status": "PASS",
+      "details": "18 config files validated"
+    },
+    {
+      "command": "python -m pytest tests/test_recovery_aware_policy_objective.py -q",
+      "status": "PASS",
+      "details": "20 passed"
+    },
+    {
+      "command": "python -m pytest tests/test_gauntlet.py tests/test_sota_evidence_infra.py tests/test_metric_integrity.py -q",
+      "status": "PASS",
+      "details": "77 passed"
+    },
+    {
+      "command": "python -m pytest -q",
+      "status": "BLOCKED_ENVIRONMENT_PROBE",
+      "details": "Blocked before collection by root-level test_dll_loading_order.py because the expected Torch lib directory does not exist; no project tests ran."
+    }
+  ],
+  "latest_smoke_activation_gate": {
+    "artifact": "recoverable_margin_ranker_tight_smoke_summary.csv",
+    "max_activation_rate": 0.02,
+    "any_needs_review": false,
+    "dense_heterogeneous_chirp_full_activation_rate": 0.009312638580931265,
+    "dense_heterogeneous_chirp_no_shield_activation_rate": 0.009312638580931265
+  },
+  "allowed_to_proceed_to_phase_2": true,
+  "claim_boundary": "No 5/5 claim is valid after Phase 1; bounded 4/4 claim remains until fresh held-out evidence proves all required gates."
+}

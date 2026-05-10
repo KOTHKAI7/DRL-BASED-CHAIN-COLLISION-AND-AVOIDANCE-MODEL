@@ -1,0 +1,7 @@
+﻿--- Testing TF ---
+TF version: 2.15.1
+TF file: C:\Users\Asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\tensorflow\__init__.py
+TF config: <module 'tensorflow._api.v2.config' from 'C:\\Users\\Asus\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python311\\site-packages\\tensorflow\\_api\\v2\\config\\__init__.py'>
+
+--- Testing Torch ---
+Torch Failed: [WinError 126] The specified module could not be found. Error loading "C:\Users\Asus\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\torch\lib\shm.dll" or one of its dependencies.

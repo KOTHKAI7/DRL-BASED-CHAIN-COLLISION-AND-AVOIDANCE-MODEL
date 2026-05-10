@@ -1,0 +1,122 @@
+project: DRL-CCA
+version: "2.0"
+seed: 42
+regime: realistic
+
+agent:
+  type: mappo
+  mappo:
+    learning_rate: 0.0003
+    gamma: 0.99
+    gae_lambda: 0.95
+    clip_ratio: 0.2
+    value_coef: 0.5
+    max_grad_norm: 0.5
+    ppo_epochs: 4
+    mini_batch_size: 256
+    entropy_coef_start: 0.02
+    entropy_coef_end: 0.005
+    alpha_hazard: 0.2
+    obs_dim: 11
+    hidden_dim: 128
+    use_lstm: false
+
+channel:
+  mode: rt
+  latency_ms: [10, 40]
+  processing_delay_ms: [5, 20]
+  packet_loss_prob: [0.02, 0.08]
+  frequency_ghz: 5.9
+  tx_power_dbm: 23.0
+  antenna_gain_dbi: 3.0
+  noise_figure_db: 9.0
+  rt_scene: simple_street_canyon_with_cars
+  snr_ref_db: 10.0
+  snr_scale_db: 5.0
+  max_delay_ms: 100.0
+  rt_update_interval: 5
+  skip_rt_recompute_on_latency: true
+  solver:
+    max_depth: 2
+    max_num_paths_per_src: 100000
+    samples_per_src: 100000
+    synthetic_array: true
+    los: true
+    specular_reflection: true
+    diffuse_reflection: false
+    refraction: false
+    diffraction: false
+    edge_diffraction: false
+    diffraction_lit_region: true
+    seed: 42
+
+training:
+  max_episodes: 100
+  max_steps_per_episode: 500
+  checkpoint_freq: 20
+  log_freq: 1
+  checkpoint_dir: checkpoints
+  log_dir: logs
+  results_dir: results
+  num_envs: 1
+  rollout_horizon: 256
+  curriculum_stage: multi_agent_graph_comm
+
+sumo:
+  port: 8813
+  timestep: 0.1
+  platoon_size_range: [25, 60]
+  vehicle_mix:
+    car: 0.55
+    truck: 0.30
+    motorcycle: 0.15
+  ego_vehicle_id: "V4"
+  lead_vehicle_id: "V0"
+  brake_timestep_range: [25, 220]
+  sudden_brake_event_count: 3
+  brake_duration_range: [12, 30]
+  brake_target_speed_range_ms: [0.0, 2.0]
+  brake_event_spacing_steps: 18
+  initial_gap_mean_m: 9.0
+  initial_gap_std_m: 2.0
+  initial_gap_min_m: 4.0
+  initial_gap_max_m: 14.0
+  vehicle_min_gap_scale: 0.5
+  driver_sigma_scale: 1.8
+  disable_speed_safety_checks: true
+  road_length_m: 2000
+  num_lanes: 3
+  speed_limit_ms: 33.3
+  max_retries: 3
+
+normalisation:
+  x_max: 2000.0
+  v_max: 33.3
+  a_min: -8.0
+  a_max: 3.0
+  d_max: 200.0
+
+reward:
+  w_safe: 1.0
+  w_smooth: 0.5
+  w_collision: 100.0
+  d_safe_min: 15.0
+  a_comfort: 2.0
+  w_comm_cost: 0.35
+  w_latency: 0.25
+  w_comm_useful: 0.2
+  w_false_comm: 0.9
+
+env:
+  multi_agent:
+    enabled: true
+    num_controlled_agents: 5
+  graph:
+    enabled: true
+    communication_radius: 200.0
+    w1: 1.0
+    w2: 1.0
+    w3: 1.0
+
+communication:
+  enabled: true

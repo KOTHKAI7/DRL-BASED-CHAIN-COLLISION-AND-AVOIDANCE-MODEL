@@ -1,0 +1,5 @@
+method,full_collision_rate,full_near_collision_rate,full_collision_plus_near,tail5_collision_rate,tail5_near_collision_rate,tail5_collision_plus_near,one_step_collision_episodes,mean_episode_length_full,mean_episode_length_tail5
+no_agent,0.14250000000000002,0.007754799999999999,0.15025480000000002,0.2,0.0,0.2,2;4;6;7;8;9;10,19.6,1.0
+heuristic_aeb_ttc,0.14250000000000002,0.0076273999999999995,0.15012740000000002,0.2,0.0,0.2,2;4;6;7;8;9;10,19.6,1.0
+chirp_safegraph_full,0.14117649999999998,0.0023529000000000002,0.14352939999999997,0.2,0.0,0.2,2;4;6;7;8;9;10,34.2,1.0
+chirp_safegraph_no_shield,0.14117649999999998,0.0023529000000000002,0.14352939999999997,0.2,0.0,0.2,2;4;6;7;8;9;10,34.2,1.0

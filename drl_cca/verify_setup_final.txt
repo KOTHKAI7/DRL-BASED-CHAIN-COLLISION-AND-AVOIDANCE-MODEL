@@ -1,0 +1,20 @@
+﻿
+============================================================
+  DRL-CCA Dependency Verification
+============================================================
+  Γ£ô PASS  Python 3.9+               Python 3.11.9
+  Γ£ô PASS  PyTorch + CUDA            PyTorch 2.3.0+cu121 | CUDA: True | GPU: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+  Γ£ô PASS  TensorFlow                TensorFlow 2.15.1 | GPUs visible: 0
+  Γ£ù FAIL  SIONNA                    Unexpected error: jit_init_thread_state(): the LLVM backend is inactive because the LLVM shared library ("LLVM-C.dll") could not be found! Set the DRJIT_LIBLLVM_PATH environment variable to specify its path.
+  Γ£ô PASS  Gymnasium                 Gymnasium 0.29.1
+  Γ£ô PASS  SUMO_HOME + TraCI         TraCI imported | SUMO_HOME: C:\Program Files (x86)\Eclipse\Sumo
+  Γ£ô PASS  SUMO binary on PATH       Eclipse SUMO sumo Version 1.20.0
+  Γ£ô PASS  NumPy                     NumPy 1.26.4
+  Γ£ô PASS  Pandas                    Pandas 2.2.2
+  Γ£ô PASS  PyYAML                    PyYAML 6.0.1
+  Γ£ô PASS  Matplotlib                Matplotlib 3.9.0
+  Γ£ù FAIL  GPU VRAM (ΓëÑ6 GB)          Only 4.3 GB VRAM. Minimum 6 GB required.
+============================================================
+  Fix all FAIL items before proceeding.
+============================================================
+

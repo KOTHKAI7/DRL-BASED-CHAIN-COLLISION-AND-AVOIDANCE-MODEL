@@ -1,0 +1,2 @@
+family,seed,method,vehicle_id,event_times,pre_event_rows,window_rows,primary_timing_classification,first_event_time,shield_active_before_first_event,shield_active_at_first_event,raw_action_primary_cause,gap_geometry_primary_cause,event_count,first_event_ttc,first_event_gap,first_event_relative_speed,recommended_next_action
+mixed_vehicle_sizes,46,chirp_safegraph_full,V1,0.600;0.700;1.100,5,17,gap_geometry_with_late_shield_intervention,0.600,yes,yes,no,yes,3,0.954762,7.44953,7.8025,Review shield trigger horizon and gap geometry before confirmatory; do not tune CHIRP yet.

@@ -1,0 +1,21 @@
+{
+  "run_id": "full__safe_mappo_full__stress__seed_43",
+  "phase": "full",
+  "method": "safe_mappo_full",
+  "category": "training",
+  "base_config": "configs/safe_graph_mappo_realistic.yaml",
+  "regime": "stress",
+  "seed": 43,
+  "command": "python train.py --config configs/safe_graph_mappo_realistic.yaml --override seed=43 --override regime=stress --override 'channel.latency_ms=[150,300]' --override 'channel.packet_loss_prob=[0.30,0.50]' --override training.log_dir=experiments/tmp_csv/full__safe_mappo_full__stress__seed_43 --override training.checkpoint_dir=experiments/tmp_ckpt/full__safe_mappo_full__stress__seed_43 --max-steps 3000 --override training.max_episodes=30 --override training.checkpoint_freq=999999",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:47:42+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T12:36:46+05:30",
+  "end_timestamp": "2026-04-05T12:39:51+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\safe_mappo_full\\stress\\seed_43\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\safe_mappo_full\\stress\\seed_43\\metrics.csv",
+  "artifact_size_bytes": 2674,
+  "artifact_sha256": "2f059b653ed42175f1b3567d45df51f4e5d62c0f17231a8afb8ce2205de42e7e"
+}

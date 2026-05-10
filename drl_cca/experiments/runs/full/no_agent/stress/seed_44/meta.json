@@ -1,0 +1,21 @@
+{
+  "run_id": "full__no_agent__stress__seed_44",
+  "phase": "full",
+  "method": "no_agent",
+  "category": "evaluation",
+  "base_config": "configs/no_agent.yaml",
+  "regime": "stress",
+  "seed": 44,
+  "command": "python train.py --config configs/no_agent.yaml --override seed=44 --override regime=stress --override 'channel.latency_ms=[150,300]' --override 'channel.packet_loss_prob=[0.30,0.50]' --override training.log_dir=experiments/tmp_csv/full__no_agent__stress__seed_44 --override training.checkpoint_dir=experiments/tmp_ckpt/full__no_agent__stress__seed_44 --test-episodes 10",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:47:42+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T13:51:02+05:30",
+  "end_timestamp": "2026-04-05T13:52:09+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\no_agent\\stress\\seed_44\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\no_agent\\stress\\seed_44\\metrics.csv",
+  "artifact_size_bytes": 1673,
+  "artifact_sha256": "1274ca0f09bbda543e0451d2e0669231619a3cc8b543df1ee47f2a4a95f3fc87"
+}

@@ -1,0 +1,6 @@
+{
+  "unlocked": true,
+  "reason": "All M4 pilot gates passed: useful communication, CHIRP runtime, gauntlet saturation break, and legacy stability.",
+  "scope": "standard_and_gauntlet_full_matrix",
+  "do_not_modify_metric_semantics": true
+}

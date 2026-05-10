@@ -1,0 +1,82 @@
+project: DRL-CCA
+version: "3.0"
+seed: 42
+regime: realistic
+
+agent:
+  type: ddqn
+
+ddqn:
+  learning_rate: 0.0001
+  gamma: 0.99
+  epsilon_start: 1.0
+  epsilon_end: 0.05
+  epsilon_decay_steps: 100000
+  replay_buffer_size: 50000
+  batch_size: 64
+  target_sync_freq: 500
+  loss: huber
+  huber_delta: 1.0
+
+network:
+  input_dim: 5
+  hidden_layers: [256, 128]
+  output_dim: 5
+  activation: relu
+
+channel:
+  mode: rician
+  latency_ms: [20, 80]
+  packet_loss_prob: [0.05, 0.15]
+  frequency_ghz: 5.9
+  tx_power_dbm: 23.0
+  antenna_gain_dbi: 3.0
+  noise_figure_db: 9.0
+  snr_ref_db: 10.0
+  snr_scale_db: 5.0
+  max_delay_ms: 100.0
+
+training:
+  max_episodes: 10
+  max_steps_per_episode: 200
+  checkpoint_freq: 10
+  log_freq: 1
+  checkpoint_dir: checkpoints
+  log_dir: logs
+  results_dir: results
+
+sumo:
+  port: 8813
+  timestep: 0.1
+  platoon_size_range: [10, 25]
+  vehicle_mix:
+    car: 0.55
+    truck: 0.30
+    motorcycle: 0.15
+  ego_vehicle_id: "V4"
+  lead_vehicle_id: "V0"
+  brake_timestep_range: [40, 150]
+  road_length_m: 2000
+  num_lanes: 3
+  speed_limit_ms: 33.3
+  max_retries: 3
+
+normalisation:
+  x_max: 2000.0
+  v_max: 33.3
+  a_min: -8.0
+  a_max: 3.0
+  d_max: 200.0
+
+reward:
+  w_safe: 1.0
+  w_smooth: 0.5
+  w_collision: 100.0
+  d_safe_min: 15.0
+
+env:
+  baseline:
+    disable_v2x_observation: true
+
+communication:
+  enabled: false

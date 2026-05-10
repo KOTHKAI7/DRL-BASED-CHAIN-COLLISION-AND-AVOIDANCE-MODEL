@@ -1,0 +1,20 @@
+﻿
+============================================================
+  DRL-CCA Dependency Verification
+============================================================
+  Γ£ô PASS  Python 3.9+               Python 3.11.9
+  Γ£ô PASS  PyTorch + CUDA            PyTorch 2.3.0+cu121 | CUDA: True | GPU: NVIDIA GeForce RTX 3050 Ti Laptop GPU
+  Γ£ô PASS  TensorFlow                TensorFlow 2.15.1 | GPUs visible: 0
+  Γ£ô PASS  SIONNA                    SIONNA 0.19.1
+  Γ£ô PASS  Gymnasium                 Gymnasium 0.29.1
+  Γ£ô PASS  SUMO_HOME + TraCI         TraCI imported | SUMO_HOME: C:\Program Files (x86)\Eclipse\Sumo
+  Γ£ô PASS  SUMO binary on PATH       Eclipse SUMO sumo Version 1.20.0
+  Γ£ô PASS  NumPy                     NumPy 1.26.4
+  Γ£ô PASS  Pandas                    Pandas 2.2.2
+  Γ£ô PASS  PyYAML                    PyYAML 6.0.1
+  Γ£ô PASS  Matplotlib                Matplotlib 3.9.0
+  Γ£ô PASS  GPU VRAM (ΓëÑ4 GB)          4.3 GB VRAM available on NVIDIA GeForce RTX 3050 Ti Laptop GPU
+============================================================
+  All checks passed. Ready to build DRL-CCA.
+============================================================
+

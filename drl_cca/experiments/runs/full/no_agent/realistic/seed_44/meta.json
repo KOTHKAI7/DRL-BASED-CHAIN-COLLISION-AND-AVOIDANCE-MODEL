@@ -1,0 +1,21 @@
+{
+  "run_id": "full__no_agent__realistic__seed_44",
+  "phase": "full",
+  "method": "no_agent",
+  "category": "evaluation",
+  "base_config": "configs/no_agent.yaml",
+  "regime": "realistic",
+  "seed": 44,
+  "command": "python train.py --config configs/no_agent.yaml --override seed=44 --override regime=realistic --override 'channel.latency_ms=[20,80]' --override 'channel.packet_loss_prob=[0.05,0.15]' --override training.log_dir=experiments/tmp_csv/full__no_agent__realistic__seed_44 --override training.checkpoint_dir=experiments/tmp_ckpt/full__no_agent__realistic__seed_44 --test-episodes 10",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:47:42+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T13:47:37+05:30",
+  "end_timestamp": "2026-04-05T13:48:45+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\no_agent\\realistic\\seed_44\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\no_agent\\realistic\\seed_44\\metrics.csv",
+  "artifact_size_bytes": 1731,
+  "artifact_sha256": "21c35bf084f60376d6a3cff5a8d90a2e8fc0f1df413603dab70afd332753ac09"
+}

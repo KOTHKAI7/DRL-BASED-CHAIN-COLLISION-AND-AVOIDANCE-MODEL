@@ -1,0 +1,6 @@
+method,suite,family,difficulty,seed,controlled_agent_count_mean,candidate_valid_receiver_count_mean
+no_agent,gauntlet,aggressive_cut_in,4,45,5.0,0.0
+no_agent,gauntlet,blackout_burst_loss,4,45,5.0,0.0
+no_agent,gauntlet,dense_heterogeneous,4,45,5.0,0.0
+no_agent,gauntlet,mixed_vehicle_sizes,4,45,5.0,0.28250000000000003
+no_agent,gauntlet,recoverable_margin,4,45,5.0,0.0

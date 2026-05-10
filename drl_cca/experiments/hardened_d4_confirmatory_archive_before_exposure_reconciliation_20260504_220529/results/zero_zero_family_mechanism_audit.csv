@@ -1,0 +1,4 @@
+family,calibration_no_agent_collision_rate,calibration_no_agent_near_collision_rate,smoke_no_agent_collision_rate,smoke_no_agent_near_collision_rate,confirmatory_no_agent_collision_rate,confirmatory_no_agent_near_collision_rate,confirmatory_chirp_collision_rate,confirmatory_chirp_near_collision_rate,exposure_gate_pass,signal_lost_after_smoke,likely_zero_zero_mechanism,confidence,recommended_action
+dense_heterogeneous,0.004482,0.000000,0.004482,0.000000,0.000000,0.000000,0.000000,0.000000,True,True,event_too_stochastic,medium,repair_or_reschedule_dense_heterogeneous_after_targeted_trace_design_review
+mixed_vehicle_sizes,0.002500,0.022645,0.002500,0.022645,0.000000,0.000000,0.000000,0.000000,True,True,scenario_too_easy_after_repair,medium_high,do_not_repair_first; keep as secondary candidate after dense/blackout decision
+recoverable_margin,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,True,False,held_family_not_repaired,high,keep_held

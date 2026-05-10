@@ -1,0 +1,21 @@
+{
+  "run_id": "full__safe_mappo_legality_only__baseline__seed_44",
+  "phase": "full",
+  "method": "safe_mappo_legality_only",
+  "category": "training",
+  "base_config": "configs/safe_graph_mappo_legality_only.yaml",
+  "regime": "baseline",
+  "seed": 44,
+  "command": "python train.py --config configs/safe_graph_mappo_legality_only.yaml --override seed=44 --override regime=baseline --override 'channel.latency_ms=[0,0]' --override 'channel.packet_loss_prob=[0.0,0.0]' --override training.log_dir=experiments/tmp_csv/full__safe_mappo_legality_only__baseline__seed_44 --override training.checkpoint_dir=experiments/tmp_ckpt/full__safe_mappo_legality_only__baseline__seed_44 --max-steps 3000 --override training.max_episodes=30 --override training.checkpoint_freq=999999",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:47:42+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T12:49:32+05:30",
+  "end_timestamp": "2026-04-05T12:52:45+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\safe_mappo_legality_only\\baseline\\seed_44\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\safe_mappo_legality_only\\baseline\\seed_44\\metrics.csv",
+  "artifact_size_bytes": 3150,
+  "artifact_sha256": "1126ee5a31044b76ea395a8b40d339ab65d4a3d72f9b9e081ba85355a75be0ef"
+}

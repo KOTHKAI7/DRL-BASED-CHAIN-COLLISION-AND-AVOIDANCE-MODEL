@@ -1,0 +1,5 @@
+Episode,Regime,Reward,Length,Collision,Mean_q_t,Mean_Loss,Mean_Q,Latency_ms,Inference_ms,Collision_Rate,Avg_SNR,Avg_Delay,Comm_Usage_Rate,False_Comm_Rate,Illegal_Lane_Change_Attempt_Rate,Masked_Lane_Change_Rate,Shield_Intervention_Rate,Shield_Override_Magnitude,Target_Lane_TTC_Front_Min,Target_Lane_TTC_Rear_Min,Post_Shield_TTC_Min,Mean_Step_Latency_ms,P95_Step_Latency_ms
+1,realistic,290.1272,245,0,0.9292,359.299572,0.1215,9.751,6.076,0.0,20.3781,30.2887,0.542857,0.538002,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.751162,12.85822
+2,realistic,358.7029,317,0,0.9576,321.276706,0.8596,9.227,4.768,0.0,15.2563,19.8347,0.528917,0.513906,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.227422,11.691395
+3,realistic,316.3301,268,0,0.9716,301.7772,3.0136,8.494,3.921,0.0,10.0378,13.266,0.517413,0.508188,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.494181,11.340951
+4,realistic,195.4303,170,0,0.9246,268.40345,6.6652,9.429,4.647,0.0,24.7195,33.7905,0.441176,0.436334,0.0,0.0,0.0,0.0,0.0,0.0,0.0,9.429276,11.889037

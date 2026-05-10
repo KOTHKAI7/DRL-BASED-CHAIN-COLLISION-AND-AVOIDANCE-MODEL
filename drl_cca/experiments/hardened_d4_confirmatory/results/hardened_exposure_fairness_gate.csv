@@ -1,0 +1,16 @@
+phase,suite,family,difficulty,seed,method_count,evaluation_cohort_count_delta,risk_exposed_vehicle_count_delta,spawn_success_count_delta,valid_inserted_vehicle_count_delta,exposure_gate_pass
+hardened_confirmatory,gauntlet,aggressive_cut_in,4,45,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,aggressive_cut_in,4,46,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,aggressive_cut_in,4,47,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,blackout_burst_loss,4,45,8,0.0,0.0,0.10000000000000053,0.10000000000000053,True
+hardened_confirmatory,gauntlet,blackout_burst_loss,4,46,8,0.0,0.0,0.10000000000000053,0.10000000000000053,True
+hardened_confirmatory,gauntlet,blackout_burst_loss,4,47,8,0.0,0.0,0.10000000000000053,0.10000000000000053,True
+hardened_confirmatory,gauntlet,dense_heterogeneous,4,45,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,dense_heterogeneous,4,46,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,dense_heterogeneous,4,47,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,mixed_vehicle_sizes,4,45,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,mixed_vehicle_sizes,4,46,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,mixed_vehicle_sizes,4,47,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,recoverable_margin,4,45,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,recoverable_margin,4,46,8,0.0,0.0,0.0,0.0,True
+hardened_confirmatory,gauntlet,recoverable_margin,4,47,8,0.0,0.0,0.0,0.0,True

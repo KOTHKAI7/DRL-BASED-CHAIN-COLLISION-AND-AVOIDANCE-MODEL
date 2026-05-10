@@ -1,0 +1,21 @@
+{
+  "run_id": "full__ddqn__stress__seed_44",
+  "phase": "full",
+  "method": "ddqn",
+  "category": "training",
+  "base_config": "configs/stress.yaml",
+  "regime": "stress",
+  "seed": 44,
+  "command": "python train.py --config configs/stress.yaml --override seed=44 --override regime=stress --override 'channel.latency_ms=[150,300]' --override 'channel.packet_loss_prob=[0.30,0.50]' --override training.log_dir=experiments/tmp_csv/full__ddqn__stress__seed_44 --override training.checkpoint_dir=experiments/tmp_ckpt/full__ddqn__stress__seed_44 --max-steps 3000 --override training.max_episodes=30 --override training.checkpoint_freq=999999",
+  "source_repo_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca",
+  "wsl_repo_path": "/home/asusasus/drl_cca",
+  "sync_timestamp": "2026-04-05T11:47:42+05:30",
+  "git_commit": "3971da14ee7a112cfa87b84bcc8bf0cbf3239734",
+  "status": "succeeded",
+  "start_timestamp": "2026-04-05T11:51:13+05:30",
+  "end_timestamp": "2026-04-05T11:51:36+05:30",
+  "stdout_log_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\ddqn\\stress\\seed_44\\run.log",
+  "metrics_path": "C:\\Users\\Asus\\OneDrive\\Desktop\\minor project\\implementation\\drl_cca\\experiments\\runs\\full\\ddqn\\stress\\seed_44\\metrics.csv",
+  "artifact_size_bytes": 1249,
+  "artifact_sha256": "8392b33176ef6f8d8d5a85dcf76381f166663fe1cdb5804508e379855a774a46"
+}

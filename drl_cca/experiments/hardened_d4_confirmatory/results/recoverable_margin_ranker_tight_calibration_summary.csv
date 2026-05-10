@@ -1,0 +1,6 @@
+family,method,seed,episodes,collision_rate_mean,near_collision_rate_mean,safety_total_mean,collision_rate_max,near_collision_rate_max,signal,saturated
+aggressive_cut_in,no_agent,45,10,0.007485900000000001,0.021958,0.0294439,0.010526,0.031579,True,False
+blackout_burst_loss,no_agent,45,10,0.0074615,0.0,0.0074615,0.009091,0.0,True,False
+dense_heterogeneous,no_agent,45,10,0.006325,0.0,0.006325,0.007692,0.0,True,False
+mixed_vehicle_sizes,no_agent,45,10,0.0197579,0.0,0.0197579,0.033333,0.0,True,False
+recoverable_margin,no_agent,45,10,0.0,0.0,0.0,0.0,0.0,False,False

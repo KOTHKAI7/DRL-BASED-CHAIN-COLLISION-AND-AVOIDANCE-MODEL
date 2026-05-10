@@ -1,0 +1,2 @@
+family,classification,safe_action_available_count,event_count,raw_action_worse_count,shield_projection_worse_count,unrecoverable_geometry_count,method_exposure_difference_count,insufficient_evidence_count,recommended_next_action,confidence,evidence_summary
+recoverable_margin,insufficient_counterfactual_evidence,0,4,4,0,0,0,4,more trace evidence,0.62,4 CHIRP primary-event rows scored over 3 horizons; 4 events lack target-lane/position evidence needed to score lateral escape; no_agent/AEB trace rows stay above the 2s TTC boundary.

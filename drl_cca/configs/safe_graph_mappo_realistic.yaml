@@ -1,0 +1,126 @@
+project: DRL-CCA
+version: "3.0"
+seed: 42
+regime: realistic
+
+agent:
+  type: safe_mappo
+  safe_mappo:
+    learning_rate: 0.0003
+    gamma: 0.99
+    gae_lambda: 0.95
+    clip_ratio: 0.2
+    value_coef: 0.5
+    risk_coef: 0.4
+    max_grad_norm: 0.5
+    ppo_epochs: 4
+    mini_batch_size: 256
+    entropy_coef_start: 0.02
+    entropy_coef_end: 0.005
+    hidden_dim: 128
+    risk_hidden_dim: 64
+    history_len: 5
+
+channel:
+  mode: rician
+  latency_ms: [20, 80]
+  packet_loss_prob: [0.05, 0.15]
+  frequency_ghz: 5.9
+  tx_power_dbm: 23.0
+  antenna_gain_dbi: 3.0
+  noise_figure_db: 9.0
+  rt_scene: simple_street_canyon_with_cars
+  snr_ref_db: 10.0
+  snr_scale_db: 5.0
+  max_delay_ms: 100.0
+
+training:
+  max_episodes: 20
+  max_steps_per_episode: 300
+  checkpoint_freq: 10
+  log_freq: 1
+  checkpoint_dir: checkpoints
+  log_dir: logs
+  results_dir: results
+  num_envs: 1
+  rollout_horizon: 256
+
+sumo:
+  port: 8813
+  timestep: 0.1
+  platoon_size_range: [20, 35]
+  vehicle_mix:
+    car: 0.55
+    truck: 0.30
+    motorcycle: 0.15
+  ego_vehicle_id: "V4"
+  lead_vehicle_id: "V0"
+  brake_timestep_range: [30, 180]
+  sudden_brake_event_count: 3
+  brake_duration_range: [10, 24]
+  brake_target_speed_range_ms: [0.0, 2.5]
+  brake_event_spacing_steps: 18
+  initial_gap_mean_m: 10.0
+  initial_gap_std_m: 2.0
+  initial_gap_min_m: 5.0
+  initial_gap_max_m: 16.0
+  road_length_m: 2000
+  num_lanes: 3
+  speed_limit_ms: 33.3
+  max_retries: 3
+
+normalisation:
+  x_max: 2000.0
+  v_max: 33.3
+  a_min: -8.0
+  a_max: 3.0
+  d_max: 200.0
+
+reward:
+  w_safe: 1.0
+  w_smooth: 0.5
+  w_collision: 100.0
+  d_safe_min: 15.0
+  a_comfort: 2.0
+  w_comm_cost: 0.1
+  w_latency: 0.1
+  w_comm_useful: 0.3
+  w_false_comm: 0.2
+  w_illegal_lane_change: 0.5
+  w_shield_intervention: 0.25
+
+env:
+  multi_agent:
+    enabled: true
+    num_controlled_agents: 5
+  graph:
+    enabled: true
+    communication_radius: 200.0
+    w1: 1.0
+    w2: 1.0
+    w3: 1.0
+  flagship:
+    enabled: true
+    ttc_cap_s: 10.0
+    packet_age_max_ms: 500.0
+    occupancy_radius_m: 40.0
+    restrictions:
+      - lane: 0
+        x_start: 850
+        x_end: 1100
+        blocked: true
+  legality:
+    enabled: true
+    front_ttc_threshold_s: 3.0
+    rear_ttc_threshold_s: 3.5
+    min_front_gap_m: 8.0
+    min_rear_gap_m: 10.0
+    max_speed_diff_ms: 8.0
+  shield:
+    enabled: true
+    emergency_ttc_s: 1.5
+    caution_ttc_s: 2.5
+    target_lane_ttc_s: 2.0
+
+communication:
+  enabled: true
